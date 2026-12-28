@@ -79,7 +79,7 @@ SPDX-License-Identifier: LGPL-3.0-or-later
     <jspecify.version>1.0.0</jspecify.version>
     <junit-jupiter.version>5.13.3</junit-jupiter.version>
     <nullaway.version>0.12.7</nullaway.version>
-    <parsson.version>1.1.7</parsson.version>
+    <parsson.version>1.1.8</parsson.version>
     <picocli.version>4.7.7</picocli.version>
     <yasson.version>3.0.4</yasson.version>
     <xz.version>1.10</xz.version>
