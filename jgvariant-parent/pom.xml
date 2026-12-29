@@ -55,7 +55,7 @@ SPDX-License-Identifier: LGPL-3.0-or-later
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-    <central-publishing-maven-plugin>0.7.0</central-publishing-maven-plugin>
+    <central-publishing-maven-plugin>0.12.0</central-publishing-maven-plugin>
     <compiler-plugin.version>3.14.0</compiler-plugin.version>
     <exec-plugin.version>3.5.1</exec-plugin.version>
     <failsafe-plugin.version>${surefire-plugin.version}</failsafe-plugin.version>
